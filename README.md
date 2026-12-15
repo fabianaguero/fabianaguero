@@ -16,13 +16,25 @@ En [Truco Agora](https://github.com/Modern-Ash/truco-agora), el modelo elige qu�
 
 **[▶ Ver a Llama 3.1 y Mistral 7B jugar con Ollama · 57 s](https://www.youtube.com/watch?v=xWPHvVbSNQw)** · [Leer el artículo](https://www.linkedin.com/pulse/la-innovaci%C3%B3n-est%C3%A1-en-que-ia-juegue-al-truco-fabian-a-aguero-r4drf/)
 
+## Agorix · Aprender a programar con Ori
+
+**¿Cuántos pasos necesita el zorro para llegar al planeta?** En *Camino recto*, la primera misión de [Agorix](https://github.com/Modern-Ash/agorix), los chicos cuentan casillas, arman un programa con bloques y lo ejecutan paso a paso.
+
+Ori, el asistente de IA, sugiere avanzar cuatro casillas y explica por qué. Quien programa puede cambiar ese número, probar la idea y explicar qué pasó.
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Modern-Ash/agorix/e552e4123f90240006bffc2de14803542b5ce515/apps/web/e2e/kids-age-palette.spec.ts-snapshots/band-9-12-linux.png"><img width="36%" src="https://raw.githubusercontent.com/Modern-Ash/agorix/e552e4123f90240006bffc2de14803542b5ce515/apps/web/e2e/kids-age-palette.spec.ts-snapshots/band-9-12-linux.png" alt="Mapa de Agorix con 12 misiones en cuatro mundos" /></a>
+  <a href="https://raw.githubusercontent.com/Modern-Ash/agorix/e552e4123f90240006bffc2de14803542b5ce515/docs/product/evidence/1127/prod-0e10b7bc191f-mission-proposal.png"><img width="61%" src="https://raw.githubusercontent.com/Modern-Ash/agorix/e552e4123f90240006bffc2de14803542b5ce515/docs/product/evidence/1127/prod-0e10b7bc191f-mission-proposal.png" alt="Camino recto con el zorro, la meta y la propuesta de Ori en el editor de bloques" /></a>
+</p>
+
+**[▶ Probar Agorix](https://agorix.modern-ash.com/)** · [Ver el código](https://github.com/Modern-Ash/agorix) · [Enfoque pedagógico](https://github.com/Modern-Ash/agorix/blob/main/README.es.md)
+
 ## Otros proyectos
 
 | Proyecto | Qué podés explorar en el código |
 | --- | --- |
 | **[Agora AI-SDLC](https://github.com/Modern-Ash/agora-ai-sdlc)** | Cómo partir de un issue, distribuir tareas entre personas y agentes y dejar registro de las decisiones y aprobaciones en Git. |
 | **[F.I.E.L.D.](https://github.com/Modern-Ash/F.I.E.L.D.)** | Una CLI para trabajar con el cliente desde el diagnóstico hasta la entrega de una solución de IA. Cada etapa define qué evidencia reunir y quién decide si avanzar. |
-| **[Agorix](https://github.com/Modern-Ash/agorix)** | Un entorno para que chicos y chicas aprendan a programar. La IA propone un cambio y quien aprende decide si lo acepta, lo prueba y explica qué pasó. |
 | **[Maia](https://github.com/fabianaguero/maia)** | Cómo escuchar cambios en un sistema mientras trabajás. La aplicación incorpora señales de logs y métricas a la música que elegís. |
 | **[BEST](https://github.com/fabianaguero/best)** | Una API en Spring Boot para firmar y verificar documentos digitales con hashes, sellos de tiempo y códigos QR, con almacenamiento en AWS. |
 

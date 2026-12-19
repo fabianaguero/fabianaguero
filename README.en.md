@@ -29,12 +29,23 @@ Ori, the AI assistant, suggests moving four squares and explains why. Kids can c
 
 **[▶ Try Agorix](https://agorix.modern-ash.com/)** · [Explore the code](https://github.com/Modern-Ash/agorix) · [Learning approach](https://github.com/Modern-Ash/agorix/blob/main/README.md)
 
+## F.I.E.L.D. · Forward-deployed AI engineering
+
+**When is an AI solution ready to move forward?** In [F.I.E.L.D.](https://github.com/Modern-Ash/F.I.E.L.D.), evidence informs the decision and a named person owns it.
+
+The CLI sets up a workspace for the agent you choose. Five stages —Frame, Investigate, Engineer, Launch and Deliver— guide the work from the operational problem through testing and delivery. Each stage records artifacts and handoffs so the team can pick up the work and decide what comes next.
+
+<p align="center">
+  <a href="https://github.com/Modern-Ash/F.I.E.L.D."><img width="100%" src="https://raw.githubusercontent.com/Modern-Ash/F.I.E.L.D./4f5122cb3c0a77860d5ad07a2aea41803180f89f/assets/branding/field-banner.jpg" alt="F.I.E.L.D. and its five stages with human decision gates" /></a>
+</p>
+
+**[Explore the project](https://github.com/Modern-Ash/F.I.E.L.D.)** · [Install and use](https://github.com/Modern-Ash/F.I.E.L.D.#quickstart) · [Explore the documentation](https://github.com/Modern-Ash/F.I.E.L.D./blob/main/docs/site/README.md)
+
 ## More projects
 
 | Project | What to explore |
 | --- | --- |
 | **[Agora AI-SDLC](https://github.com/Modern-Ash/agora-ai-sdlc)** | Start from an issue, assign work to people and agents, and track decisions and approvals in Git. |
-| **[F.I.E.L.D.](https://github.com/Modern-Ash/F.I.E.L.D.)** | A CLI for working with clients from discovery through delivery. Each stage spells out what evidence to gather and who decides whether to proceed. |
 | **[Maia](https://github.com/fabianaguero/maia)** | A desktop app that mixes signals from logs and metrics into your music so you can hear changes in a running system. |
 | **[BEST](https://github.com/fabianaguero/best)** | A Spring Boot API for signing and verifying digital documents using hashes, timestamps, QR codes and AWS storage. |
 

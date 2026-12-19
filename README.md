@@ -29,12 +29,23 @@ Ori, el asistente de IA, sugiere avanzar cuatro casillas y explica por qué. Qui
 
 **[▶ Probar Agorix](https://agorix.modern-ash.com/)** · [Ver el código](https://github.com/Modern-Ash/agorix) · [Enfoque pedagógico](https://github.com/Modern-Ash/agorix/blob/main/README.es.md)
 
+## F.I.E.L.D. · Ingeniería de IA junto al cliente
+
+**¿Cuándo está una solución de IA lista para pasar al siguiente paso?** En [F.I.E.L.D.](https://github.com/Modern-Ash/F.I.E.L.D.), la decisión se apoya en evidencia y tiene un responsable humano.
+
+La CLI prepara un workspace para trabajar con el agente elegido. Sus cinco etapas —Frame, Investigate, Engineer, Launch y Deliver— guían desde el problema operativo hasta la prueba y la entrega. Cada etapa deja artefactos y handoffs para que el equipo pueda retomar el trabajo y decidir cómo seguir.
+
+<p align="center">
+  <a href="https://github.com/Modern-Ash/F.I.E.L.D."><img width="100%" src="https://raw.githubusercontent.com/Modern-Ash/F.I.E.L.D./4f5122cb3c0a77860d5ad07a2aea41803180f89f/assets/branding/field-banner.jpg" alt="F.I.E.L.D. y sus cinco etapas de trabajo con decisiones humanas" /></a>
+</p>
+
+**[Ver el proyecto](https://github.com/Modern-Ash/F.I.E.L.D.)** · [Instalación y uso](https://github.com/Modern-Ash/F.I.E.L.D.#quickstart) · [Explorar la documentación](https://github.com/Modern-Ash/F.I.E.L.D./blob/main/docs/site/README.md)
+
 ## Otros proyectos
 
 | Proyecto | Qué podés explorar en el código |
 | --- | --- |
 | **[Agora AI-SDLC](https://github.com/Modern-Ash/agora-ai-sdlc)** | Cómo partir de un issue, distribuir tareas entre personas y agentes y dejar registro de las decisiones y aprobaciones en Git. |
-| **[F.I.E.L.D.](https://github.com/Modern-Ash/F.I.E.L.D.)** | Una CLI para trabajar con el cliente desde el diagnóstico hasta la entrega de una solución de IA. Cada etapa define qué evidencia reunir y quién decide si avanzar. |
 | **[Maia](https://github.com/fabianaguero/maia)** | Cómo escuchar cambios en un sistema mientras trabajás. La aplicación incorpora señales de logs y métricas a la música que elegís. |
 | **[BEST](https://github.com/fabianaguero/best)** | Una API en Spring Boot para firmar y verificar documentos digitales con hashes, sellos de tiempo y códigos QR, con almacenamiento en AWS. |
 

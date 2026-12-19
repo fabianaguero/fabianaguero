@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/faguero/) · [Medium](https://medium.com/@faguero) · [Modern Ash](https://github.com/Modern-Ash) · [English version](https://github.com/fabianaguero/fabianaguero/blob/main/README.en.md)
 
-Llevo más de 20 años desarrollando sistemas backend, principalmente con **Java y Spring Boot**. Hoy trabajo con equipos que incorporan agentes de IA al desarrollo de software. También doy clases sobre IA y blockchain.
+Soy **Staff GenAI Engineer & Tech Lead**, con más de 25 años construyendo software crítico en banca, fintech y el sector público. Mi base es la ingeniería de software, la arquitectura de sistemas distribuidos, Java, Spring Boot y AWS. Actualmente trabajo en la integración de agentes de IA al ciclo de desarrollo mediante **AI-SDLC, Spec-Driven Development y Harness Engineering**, combinando gobernanza, trazabilidad y automatización. Diseño soluciones de IA generativa, capacito equipos y desarrollo frameworks open source. Sigo disfrutando de lo que me llevó a esta profesión hace más de dos décadas: entender problemas, experimentar, escribir código y construir soluciones que funcionen en el mundo real.
 
 Cuando diseño un sistema con agentes, empiezo por una pregunta que se entiende muy bien en una mesa de truco. **¿Quién decide si una jugada es válida?**
 

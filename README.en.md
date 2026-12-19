@@ -41,12 +41,22 @@ The CLI sets up a workspace for the agent you choose. Five stages —Frame, Inve
 
 **[Explore the project](https://github.com/Modern-Ash/F.I.E.L.D.)** · [Install and use](https://github.com/Modern-Ash/F.I.E.L.D.#quickstart) · [Explore the documentation](https://github.com/Modern-Ash/F.I.E.L.D./blob/main/docs/site/README.md)
 
+## Maia · Hear what your systems are doing
+
+**Can you notice a change in a system without opening another dashboard?** [Maia](https://github.com/fabianaguero/maia) is a local-first desktop app that turns technical signals into a musical mix. Choose a track or playlist and Maia adds signals from logs, repositories and metrics so you can hear changes while you work.
+
+<p align="center">
+  <a href="https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/library-home.png"><img width="36%" src="https://raw.githubusercontent.com/fabianaguero/maia/400923a57b7239a55cd2fe5a533cca332b6ad748/site/public/assets/screenshots/library-home.png" alt="Maia's local library" /></a>
+  <a href="https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/live-monitor.png"><img width="61%" src="https://raw.githubusercontent.com/fabianaguero/maia/400923a57b7239a55cd2fe5a533cca332b6ad748/site/public/assets/screenshots/live-monitor.png" alt="Maia's live monitor" /></a>
+</p>
+
+**[Explore Maia](https://github.com/fabianaguero/maia)** · [View the live monitor](https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/live-monitor.png) · [Architecture](https://github.com/fabianaguero/maia/blob/main/docs/architecture.md)
+
 ## More projects
 
 | Project | What to explore |
 | --- | --- |
 | **[Agora AI-SDLC](https://github.com/Modern-Ash/agora-ai-sdlc)** | Start from an issue, assign work to people and agents, and track decisions and approvals in Git. |
-| **[Maia](https://github.com/fabianaguero/maia)** | A desktop app that mixes signals from logs and metrics into your music so you can hear changes in a running system. |
 | **[BEST](https://github.com/fabianaguero/best)** | A Spring Boot API for signing and verifying digital documents using hashes, timestamps, QR codes and AWS storage. |
 
 ## Technologies I work with

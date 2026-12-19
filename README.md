@@ -41,12 +41,22 @@ La CLI prepara un workspace para trabajar con el agente elegido. Sus cinco etapa
 
 **[Ver el proyecto](https://github.com/Modern-Ash/F.I.E.L.D.)** · [Instalación y uso](https://github.com/Modern-Ash/F.I.E.L.D.#quickstart) · [Explorar la documentación](https://github.com/Modern-Ash/F.I.E.L.D./blob/main/docs/site/README.md)
 
+## Maia · Escuchar el estado de un sistema
+
+**¿Podés detectar un cambio en un sistema sin mirar otro dashboard?** [Maia](https://github.com/fabianaguero/maia) es una aplicación de escritorio local-first que convierte señales técnicas en una mezcla musical. Elegís una pista o playlist y Maia incorpora señales de logs, repositorios y métricas para que puedas escuchar cambios mientras trabajás.
+
+<p align="center">
+  <a href="https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/library-home.png"><img width="36%" src="https://raw.githubusercontent.com/fabianaguero/maia/400923a57b7239a55cd2fe5a533cca332b6ad748/site/public/assets/screenshots/library-home.png" alt="Biblioteca local de Maia" /></a>
+  <a href="https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/live-monitor.png"><img width="61%" src="https://raw.githubusercontent.com/fabianaguero/maia/400923a57b7239a55cd2fe5a533cca332b6ad748/site/public/assets/screenshots/live-monitor.png" alt="Monitor en vivo de Maia" /></a>
+</p>
+
+**[Explorar Maia](https://github.com/fabianaguero/maia)** · [Ver el monitor](https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/live-monitor.png) · [Arquitectura](https://github.com/fabianaguero/maia/blob/main/docs/architecture.md)
+
 ## Otros proyectos
 
 | Proyecto | Qué podés explorar en el código |
 | --- | --- |
 | **[Agora AI-SDLC](https://github.com/Modern-Ash/agora-ai-sdlc)** | Cómo partir de un issue, distribuir tareas entre personas y agentes y dejar registro de las decisiones y aprobaciones en Git. |
-| **[Maia](https://github.com/fabianaguero/maia)** | Cómo escuchar cambios en un sistema mientras trabajás. La aplicación incorpora señales de logs y métricas a la música que elegís. |
 | **[BEST](https://github.com/fabianaguero/best)** | Una API en Spring Boot para firmar y verificar documentos digitales con hashes, sellos de tiempo y códigos QR, con almacenamiento en AWS. |
 
 ## Tecnologías con las que trabajo

@@ -10,6 +10,8 @@ When I design a system with agents, I start with a question that's easy to illus
 
 ## Two language models at the card table
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-222222?style=flat-square&logo=ollama&logoColor=white)
+
 In [Truco Agora](https://github.com/Modern-Ash/truco-agora), the model picks a move and the game engine enforces the rules. If the agent proposes an illegal move, the engine has a legal fallback. That lets me swap models and compare strategies while keeping the rules fixed.
 
 [![Truco Agora showing a human player, an AI opponent and the match history](https://raw.githubusercontent.com/Modern-Ash/truco-agora/main/docs/images/mesa-escritorio.png)](https://www.youtube.com/watch?v=xWPHvVbSNQw)
@@ -17,6 +19,8 @@ In [Truco Agora](https://github.com/Modern-Ash/truco-agora), the model picks a m
 **[▶ Watch Llama 3.1 and Mistral 7B play locally with Ollama · 57 s](https://www.youtube.com/watch?v=xWPHvVbSNQw)** · [Read the article in Spanish](https://www.linkedin.com/pulse/la-innovaci%C3%B3n-est%C3%A1-en-que-ia-juegue-al-truco-fabian-a-aguero-r4drf/)
 
 ## Agorix · Learning to code with Ori
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 **How many steps does the fox need to reach the planet?** In *Camino recto* (Straight Ahead), the first [Agorix](https://github.com/Modern-Ash/agorix) mission, kids count squares, build a program with blocks and run it one step at a time.
 
@@ -31,6 +35,8 @@ Ori, the AI assistant, suggests moving four squares and explains why. Kids can c
 
 ## F.I.E.L.D. · Forward-deployed AI engineering
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 **When is an AI solution ready to move forward?** In [F.I.E.L.D.](https://github.com/Modern-Ash/F.I.E.L.D.), evidence informs the decision and a named person owns it.
 
 The CLI sets up a workspace for the agent you choose. Five stages —Frame, Investigate, Engineer, Launch and Deliver— guide the work from the operational problem through testing and delivery. Each stage records artifacts and handoffs so the team can pick up the work and decide what comes next.
@@ -43,6 +49,8 @@ The CLI sets up a workspace for the agent you choose. Five stages —Frame, Inve
 
 ## Maia · Hear what your systems are doing
 
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
 **Can you notice a change in a system without opening another dashboard?** [Maia](https://github.com/fabianaguero/maia) is a local-first desktop app that turns technical signals into a musical mix. Choose a track or playlist and Maia adds signals from logs, repositories and metrics so you can hear changes while you work.
 
 <p align="center">
@@ -53,6 +61,8 @@ The CLI sets up a workspace for the agent you choose. Five stages —Frame, Inve
 **[Explore Maia](https://github.com/fabianaguero/maia)** · [View the live monitor](https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/live-monitor.png) · [Architecture](https://github.com/fabianaguero/maia/blob/main/docs/architecture.md)
 
 ## Maitre · Restaurant operations
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 **How do you coordinate service from reservation to payment?** [Maitre](https://github.com/Adayala/maitre) is a modular platform for Argentine restaurants that connects front-of-house, reservations, orders, kitchen, bills and payments. Its design supports multiple brands and locations, including local invoicing requirements.
 

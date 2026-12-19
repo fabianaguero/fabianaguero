@@ -52,6 +52,18 @@ La CLI prepara un workspace para trabajar con el agente elegido. Sus cinco etapa
 
 **[Explorar Maia](https://github.com/fabianaguero/maia)** · [Ver el monitor](https://github.com/fabianaguero/maia/blob/main/site/public/assets/screenshots/live-monitor.png) · [Arquitectura](https://github.com/fabianaguero/maia/blob/main/docs/architecture.md)
 
+## Maitre · La operación de un restaurante
+
+**¿Cómo se coordina un servicio desde la reserva hasta el cobro?** [Maitre](https://github.com/Adayala/maitre) es una plataforma modular para restaurantes argentinos que conecta salón, reservas, pedidos, cocina, cuentas y pagos. Su diseño contempla múltiples marcas y sucursales, con requisitos locales de facturación.
+
+El proyecto usa Spec-Driven Development para definir contratos verificables y guiar la implementación de las distintas aplicaciones de la operación.
+
+<p align="center">
+  <a href="https://github.com/Adayala/maitre"><img width="55%" src="https://raw.githubusercontent.com/Adayala/maitre/c3be49431b3331175868a849b12608974165d995/docs/assets/branding/maitre-logo.png" alt="Identidad visual de Maitre" /></a>
+</p>
+
+**[Explorar Maitre](https://github.com/Adayala/maitre)** · [Aplicación para clientes](https://maitre-customer.vercel.app) · [Arquitectura](https://github.com/Adayala/maitre/blob/main/docs/foundation/18-architecture-components-design-views.md)
+
 ## Otros proyectos
 
 | Proyecto | Qué podés explorar en el código |
